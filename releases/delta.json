@@ -4,93 +4,93 @@
   "url": "https://github.com/dandavison/delta",
   "releases": [
     {
-      "title": "0.21.2",
-      "description": "This is mainly a bug fix release that allows the TUI to use editors such as `vim` and `emacs -nw`. See https://github.com/dandavison/gitu/pull/7. It also contains improvements to submodule display.\r\n\r\n## What's Changed\r\n* Show TUI setup in the README by @dandavison in https://github.com/dandavison/delta/pull/2335\r\n* Indicate submodule dirty state by @Tegrask in https://github.com/dandavison/delta/pull/2349\r\n\r\n## New Contributors\r\n* @Tegrask made their first contribution in https://github.com/dandavison/delta/pull/2349\r\n\r\n**Full Changelog**: https://github.com/dandavison/delta/compare/0.21.1...0.21.2",
-      "tag": "0.21.2",
+      "title": "0.22.0",
+      "description": "This release adds experimental difftastic support to the TUI, and makes a \ud83d\udca5 breaking change to TUI config. Please use the command `delta --tui --migrate-old-config` if you're affected by the latter.\r\n\r\n## What's Changed\r\n* fix: separate \"(binary file)\" suffix from filename in hyperlinks by @abobov in https://github.com/dandavison/delta/pull/2075\r\n* difftastic TUI integration by @dandavison in https://github.com/dandavison/delta/pull/2353\r\n* \ud83d\udca5 tui config by @dandavison in https://github.com/dandavison/delta/pull/2360\r\n\r\n## New Contributors\r\n* @abobov made their first contribution in https://github.com/dandavison/delta/pull/2075\r\n\r\n**Full Changelog**: https://github.com/dandavison/delta/compare/0.21.2...0.22.0",
+      "tag": "0.22.0",
       "assets": [
         {
-          "name": "delta-0.21.2-aarch64-apple-darwin.tar.gz",
-          "size": 4363718,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-aarch64-apple-darwin.tar.gz",
+          "name": "delta-0.22.0-aarch64-apple-darwin.tar.gz",
+          "size": 4557911,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-aarch64-apple-darwin.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:ac78b8953c5087852437bfa0abfcc7908db1f7a7b7ab0e39e114a9454bb335a4"
+          "checksum": "sha256:1baa389d6de21e41f6de8a328ed2e19a4fdef6112641420bf591ead50299cab5"
         },
         {
-          "name": "delta-0.21.2-aarch64-unknown-linux-gnu.tar.gz",
-          "size": 4825945,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-aarch64-unknown-linux-gnu.tar.gz",
+          "name": "delta-0.22.0-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 5023257,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-aarch64-unknown-linux-gnu.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:36dca3ddb293d2fa635aa2bf9c53c0ba2d38dcd749290d81c6685974cf3799c4"
+          "checksum": "sha256:9f462d3ffb74d188964f2f0c408619f1d63f60425f87f3dce83bab0db1c71313"
         },
         {
-          "name": "delta-0.21.2-arm-unknown-linux-gnueabihf.tar.gz",
-          "size": 4815041,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-arm-unknown-linux-gnueabihf.tar.gz",
+          "name": "delta-0.22.0-arm-unknown-linux-gnueabihf.tar.gz",
+          "size": 5020119,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-arm-unknown-linux-gnueabihf.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:03107ecfb58994afb9f0cedf5cd55cd2cb286d3d87da031426a6f737e919e676"
+          "checksum": "sha256:0df265c1823de377833481858fab44e369e78c7f2d16832e40bebee67ac60de8"
         },
         {
-          "name": "delta-0.21.2-i686-unknown-linux-gnu.tar.gz",
-          "size": 5533080,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-i686-unknown-linux-gnu.tar.gz",
+          "name": "delta-0.22.0-i686-unknown-linux-gnu.tar.gz",
+          "size": 5789318,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-i686-unknown-linux-gnu.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:b9d024050d9fd65b59a33d7211e857080c8366251e220d742f325da6415e17ad"
+          "checksum": "sha256:fbc44ae98c9e156b365ef83cb8df1acda54481412e815e691d78b9e8742798ba"
         },
         {
-          "name": "delta-0.21.2-x86_64-pc-windows-msvc.zip",
-          "size": 4718925,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-x86_64-pc-windows-msvc.zip",
+          "name": "delta-0.22.0-x86_64-pc-windows-msvc.zip",
+          "size": 4914399,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-pc-windows-msvc.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:494af2013670f0304320d5e3ab5496274e5dd95cb1ce442181e3ce677f56af3d"
+          "checksum": "sha256:c9e1eb86cceaa4713c47bdeb4ce2476b78ac7f1082dac8b9cb66cad508cbdd5c"
         },
         {
-          "name": "delta-0.21.2-x86_64-unknown-linux-gnu.tar.gz",
-          "size": 5164932,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-x86_64-unknown-linux-gnu.tar.gz",
+          "name": "delta-0.22.0-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 5381850,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-unknown-linux-gnu.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:5d41046c4ada17e7d080e1e5dbbd46544146bb5597e2ab56881a8c594272cd06"
+          "checksum": "sha256:10d20fd7b7e0350e7996ff191a68bfd52093a2361c72b08f6fa10b31dd6782ce"
         },
         {
-          "name": "delta-0.21.2-x86_64-unknown-linux-musl.tar.gz",
-          "size": 5209255,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-x86_64-unknown-linux-musl.tar.gz",
+          "name": "delta-0.22.0-x86_64-unknown-linux-musl.tar.gz",
+          "size": 5425852,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-unknown-linux-musl.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:d4c55c9b9991c308cad84412e8a8afdc990779e4dd021f6ebb277a4249719b9f"
+          "checksum": "sha256:04bc8cde7e73e8603ce75fe6054453f316ca47263aa7d5832748ab442f5ad051"
         },
         {
-          "name": "git-delta-musl_0.21.2_amd64.deb",
-          "size": 3934276,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/git-delta-musl_0.21.2_amd64.deb",
+          "name": "git-delta-musl_0.22.0_amd64.deb",
+          "size": 4092676,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/git-delta-musl_0.22.0_amd64.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:c7e9b90f89eea79405e7a9edd90079ef1fc529d9b4c88186dd911ec69aad7bb8"
+          "checksum": "sha256:e5d3d5bb2f886e8b689c5efb1af348ad376b81c2a590db1add00970a73ba1955"
         },
         {
-          "name": "git-delta_0.21.2_amd64.deb",
-          "size": 3885172,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/git-delta_0.21.2_amd64.deb",
+          "name": "git-delta_0.22.0_amd64.deb",
+          "size": 4041668,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/git-delta_0.22.0_amd64.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:a4e159f91f97ebee8db223b697a81356c0cfedd312af6f1c161bdc4176b03d9d"
+          "checksum": "sha256:109eac8927a80a7801e025901dcee8d56aa50a8de1805a111d98b5d6dbe5d647"
         },
         {
-          "name": "git-delta_0.21.2_arm64.deb",
-          "size": 3459672,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/git-delta_0.21.2_arm64.deb",
+          "name": "git-delta_0.22.0_arm64.deb",
+          "size": 3595176,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/git-delta_0.22.0_arm64.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:fe53d5a3d07687a8f444e419a0ae4ed1098792658af58e4006b012e5c5c198b0"
+          "checksum": "sha256:968964e9eb8a2e0b83b3aa27e29ce2ce61ace9ab51d4c37726f73d5559153fa2"
         },
         {
-          "name": "git-delta_0.21.2_armhf.deb",
-          "size": 3435068,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/git-delta_0.21.2_armhf.deb",
+          "name": "git-delta_0.22.0_armhf.deb",
+          "size": 3573120,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/git-delta_0.22.0_armhf.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:8788da12138c65418ad2ec5832f1e7d5fa228e09ede93eb3191f47109b6a5c9b"
+          "checksum": "sha256:5de7759b275124be43ed03910c64f3c70ae6c8dadeeacf37389e1af6db6eea75"
         },
         {
-          "name": "git-delta_0.21.2_i386.deb",
-          "size": 4199792,
-          "url": "https://github.com/dandavison/delta/releases/download/0.21.2/git-delta_0.21.2_i386.deb",
+          "name": "git-delta_0.22.0_i386.deb",
+          "size": 4386436,
+          "url": "https://github.com/dandavison/delta/releases/download/0.22.0/git-delta_0.22.0_i386.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:f8d4844d101cc65f5310166975d0cb13074b9932252552c78340599aac377bfd"
+          "checksum": "sha256:a6e223f290b6c65c8a47ca44c754eff12d362563420e900c88f623dc11be8fc5"
         }
       ]
     }
