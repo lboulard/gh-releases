@@ -4,37 +4,37 @@
   "url": "https://github.com/uncrustify/uncrustify",
   "releases": [
     {
-      "title": "Uncrustify 0.83.0",
-      "description": "This version contains 44 new options.\r\n\r\n### Pre compiled binaries for Windows\r\n\r\n64 bits: [uncrustify-0.83.0_f-win64.zip](https://github.com/user-attachments/files/27889352/uncrustify-0.83.0_f-win64.zip)\r\n32 bits: [uncrustify-0.83.0_f-win32.zip](https://github.com/user-attachments/files/27889414/uncrustify-0.83.0_f-win32.zip)\r\n\r\n### Source code\r\n[uncrustify-0.83.0.tar.gz](https://github.com/user-attachments/files/27889479/uncrustify-0.83.0.tar.gz)\r\n[uncrustify-0.83.0.zip](https://github.com/user-attachments/files/27889511/uncrustify-0.83.0.zip)\r\n\r\n\r\n### Building from source\r\n\r\nPlease refer to the [build](https://github.com/uncrustify/uncrustify#build) section in the README file for instructions on how to build Uncrustify from source.",
-      "tag": "uncrustify-0.83.0",
+      "title": "Uncrustify 0.84.0",
+      "description": "This version contains 18 new options.\r\n\r\n### Pre compiled binaries for Windows\r\n\r\n64 bits: [uncrustify-0.84.0_f-win64.zip](https://github.com/user-attachments/files/35562028/uncrustify-0.84.0_f-win64.zip)\r\n32 bits: [uncrustify-0.84.0_f-win32.zip](https://github.com/user-attachments/files/35562050/uncrustify-0.84.0_f-win32.zip)\r\n\r\n### Source code\r\n\r\n[uncrustify-0.84.0.tar.gz](https://github.com/user-attachments/files/35562059/uncrustify-0.84.0.tar.gz)\r\n[uncrustify-0.84.0.zip](https://github.com/user-attachments/files/35562060/uncrustify-0.84.0.zip)\r\n\r\n### Building from source\r\n\r\nPlease refer to the [build](https://github.com/uncrustify/uncrustify#build) section in the README file for instructions on how to build Uncrustify from source.",
+      "tag": "uncrustify-0.84.0",
       "assets": [
         {
-          "name": "uncrustify-0.83.0.tar.gz",
-          "size": 1890645,
-          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.83.0/uncrustify-0.83.0.tar.gz",
+          "name": "uncrustify-0.84.0.tar.gz",
+          "size": 1973292,
+          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.84.0/uncrustify-0.84.0.tar.gz",
           "content_type": "application/gzip",
-          "checksum": "sha256:0aed2c5df101d5108b9cc8d6da0dddfad1286a66b49c794e38b2a6d0d868393e"
+          "checksum": "sha256:f1e55bd319c100980eef6ad14bb39d2f2915363b76d8c91d089814006a773c62"
         },
         {
-          "name": "uncrustify-0.83.0.zip",
-          "size": 3972962,
-          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.83.0/uncrustify-0.83.0.zip",
+          "name": "uncrustify-0.84.0.zip",
+          "size": 4245057,
+          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.84.0/uncrustify-0.84.0.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:a731d613a805f123ff3485228810557808415743365f69e555ac502a68c65255"
+          "checksum": "sha256:95e9085d9c044bd826f9fb27e8a28c9a42047979ffd6dd9c8bf14f2d730b901d"
         },
         {
-          "name": "uncrustify-0.83.0_f-win32.zip",
-          "size": 1173617,
-          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.83.0/uncrustify-0.83.0_f-win32.zip",
+          "name": "uncrustify-0.84.0_f-win32.zip",
+          "size": 1202724,
+          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.84.0/uncrustify-0.84.0_f-win32.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:477d329cd7b717fb535a8d584781308ca71ba7509d4ef14b61174b3966992b12"
+          "checksum": "sha256:8777c0c70038d7478e22d94f410d86353084593b5ca9a8f117fd080d446cc638"
         },
         {
-          "name": "uncrustify-0.83.0_f-win64.zip",
-          "size": 1136829,
-          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.83.0/uncrustify-0.83.0_f-win64.zip",
+          "name": "uncrustify-0.84.0_f-win64.zip",
+          "size": 1148159,
+          "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.84.0/uncrustify-0.84.0_f-win64.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:af017849b2002bb1d23ec72959450adeac00a274612e62029b175a37f4178805"
+          "checksum": "sha256:5d36c4921066f9a137829b1747d64e0dfe9b63404e06ea46081e5a33556fece6"
         }
       ]
     }
