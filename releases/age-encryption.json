@@ -4,135 +4,72 @@
   "url": "https://github.com/FiloSottile/age",
   "releases": [
     {
-      "title": "age v1.3.2",
-      "description": "age v1.3.2 is a minor release with a wide range of fixes and hardening improvements.\r\n\r\nSome previously-accepted inputs are now rejected: headers over 2 MiB or 1024 recipients, malformed SSH keys in recipients files, and non-UTF-8 plaintext written to a terminal (force with `-o -`).\r\n\r\nPre-built binaries now cover windows/arm64 and darwin/amd64, and release archives include the compatibility plugins (age-plugin-pq, age-plugin-tag, and age-plugin-tagpq).",
-      "tag": "v1.3.2",
+      "title": "age v1.4.0: post-quantum by default",
+      "description": "age's job is to keep your files confidential for a long time in the future. Due to [recent updates to quantum cryptanalysis timelines](https://words.filippo.io/crqc-timeline/), we don't believe age's original X25519-based keys are up to that job anymore, and you need to take action.\r\n\r\n**Your files encrypted with legacy keys could become retroactively decryptable in the future, sooner than most of us anticipated.** You need to generate new post-quantum keys, and you need to re-encrypt files that were encrypted with legacy non-PQ keys.\r\n\r\n`age-keygen` now defaults to post-quantum keys. `age` now warns on any use of legacy non-PQ keys.\r\n\r\nSee [age and post-quantum cryptography](https://age-encryption.org/pq-warning) for more details.\r\n\r\n### New stanzas for hardware plugin recipients\r\n\r\nEncrypting to `age1tag1...` and `age1tagpq1...` recipients now produces [the new `p256tagv2` and `mlkem768p256tagv2` stanzas](https://github.com/C2SP/C2SP/pull/402). The tag in the previous stanzas made it possible to link files encrypted to the same recipient by brute-forcing 2\u00b3\u00b2 values, without knowledge of the recipient.\r\n\r\n**Hardware plugins need to be updated to decrypt files encrypted with this version.**\r\n\r\nThe new [Recipient.TagV2](https://filippo.io/age/tag#Recipient.TagV2) method computes the new tag for plugin implementations, and C2SP has [the specification](https://c2sp.org/age#the-tagged-recipient-types).\r\n\r\n### Go API deprecations\r\n\r\nFunctions that generate legacy keys, or that parse legacy recipients, are now deprecated: [GenerateX25519Identity](https://filippo.io/age#GenerateX25519Identity), [ParseX25519Recipient](https://filippo.io/age#ParseX25519Recipient), [ParseRecipients](https://filippo.io/age#ParseRecipients), [agessh.ParseRecipient](https://filippo.io/age/agessh#ParseRecipient), [agessh.NewEd25519Recipient](https://filippo.io/age/agessh#NewEd25519Recipient), [agessh.NewRSARecipient](https://filippo.io/age/agessh#NewRSARecipient), [tag.ParseRecipient](https://filippo.io/age/tag#ParseRecipient), [tag.NewClassicRecipient](https://filippo.io/age/tag#NewClassicRecipient), and [plugin.EncodeX25519Recipient](https://filippo.io/age/plugin#EncodeX25519Recipient).\r\n\r\nThe new [ParsePostQuantumRecipients](https://filippo.io/age#ParsePostQuantumRecipients) and [tag.ParseHybridRecipient](https://filippo.io/age/tag#ParseHybridRecipient) only support post-quantum recipients.\r\n\r\nNote that Go deprecations are surfaced by IDEs and linters but don't stop you from using deprecated functions.\r\n\r\n[ScryptRecipient](https://filippo.io/age#ScryptRecipient) now returns the `postquantum` label, and the agessh recipients have String methods.\r\n\r\n### age-inspect\r\n\r\nage-inspect(1) now recognizes the recipient types of more plugins, and ignores the random stanzas that rage adds to every file, which made them all report \"unknown\".\r\n\r\n### Fixes and hardening\r\n\r\nThe armor reader no longer buffers a line of unbounded length before rejecting it (#756).\r\n\r\nEncrypt now refuses to write headers with more than 1024 recipients, which could never be decrypted (#767).\r\n\r\nage(1) now refuses to write to the same file it is reading from standard input (#766).\r\n\r\nControl characters in plugin messages and errors are now replaced before being printed to the terminal (#769).\r\n\r\nDecryption now makes no allocations per chunk (#753).",
+      "tag": "v1.4.0",
       "assets": [
         {
-          "name": "age-v1.3.2-darwin-amd64.tar.gz",
-          "size": 19376787,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-amd64.tar.gz",
+          "name": "age-v1.4.0-darwin-amd64.tar.gz",
+          "size": 19402088,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:1d1e4bc66e1427edad7739ae7616157de0e79db8b6d2a1497d7d9925fb06a539"
+          "checksum": "sha256:1e85787809b37cd1917f67029f47f47ee9c9940545beb1f60e08ee5feac3fade"
         },
         {
-          "name": "age-v1.3.2-darwin-amd64.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-amd64.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:b6930f50fd0e253c351b66d91239cf15d6c3d35282b1ec18ce63a525d5da2e28"
-        },
-        {
-          "name": "age-v1.3.2-darwin-arm64.tar.gz",
-          "size": 18106798,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-arm64.tar.gz",
+          "name": "age-v1.4.0-darwin-arm64.tar.gz",
+          "size": 18128277,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:e2020b073c44f692685a24d6abc378817eb81ffaaf49fd0531ef8565f767f2f5"
+          "checksum": "sha256:4df1e454ac5385da12332df159e74c1c834cd59aac80dc084d0dcac3a9ce4876"
         },
         {
-          "name": "age-v1.3.2-darwin-arm64.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-arm64.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:26e3fcc371f19e35c7d37500baf8e82c4386538dc6f47e66f4e0fefec50531e4"
-        },
-        {
-          "name": "age-v1.3.2-freebsd-amd64.tar.gz",
-          "size": 18782171,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-freebsd-amd64.tar.gz",
+          "name": "age-v1.4.0-freebsd-amd64.tar.gz",
+          "size": 18809266,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:d4687997d3ebfcc352ac529208e953edff68a652786de2701a03fec701a1e798"
+          "checksum": "sha256:db3d17de0f5fcc70146d105394c0c3627d1b981c6440e980ff79ac3d22cafbce"
         },
         {
-          "name": "age-v1.3.2-freebsd-amd64.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-freebsd-amd64.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:d9f8d2b1821d7eed00bb99e52c0b33b8681fbde204d5e0fd4737ebd19a3dfda5"
-        },
-        {
-          "name": "age-v1.3.2-linux-amd64.tar.gz",
-          "size": 19405817,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-amd64.tar.gz",
+          "name": "age-v1.4.0-linux-amd64.tar.gz",
+          "size": 19429511,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:cbe24006683f8eb669266162894b9a522a1af52f2665fbc63a4bb032ed26ac10"
+          "checksum": "sha256:63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd"
         },
         {
-          "name": "age-v1.3.2-linux-amd64.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-amd64.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:98402fa59b4e433426156b4a7e74a32e44902e0434c61158f7de18ffc84f1f97"
-        },
-        {
-          "name": "age-v1.3.2-linux-arm.tar.gz",
-          "size": 19035952,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-arm.tar.gz",
+          "name": "age-v1.4.0-linux-arm.tar.gz",
+          "size": 19061921,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:0ceba62c92701b30b3336abf064714c1a6ea5fa0c75ee367ce36d4f9c0f8e6ce"
+          "checksum": "sha256:691d0d9800eaea8842a3e532c1d35e1cebe1f63c604255887dc8d54c06dafbd5"
         },
         {
-          "name": "age-v1.3.2-linux-arm.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-arm.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:3314961d6a928428a1e00ee8c31583dc9c16b8bcc73125356905ae634650b298"
-        },
-        {
-          "name": "age-v1.3.2-linux-arm64.tar.gz",
-          "size": 17771923,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-arm64.tar.gz",
+          "name": "age-v1.4.0-linux-arm64.tar.gz",
+          "size": 17791351,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:6b8dc4333c53a5a57c9e5834e3a48f92605d7154014cd07269ff3327db5d37f4"
+          "checksum": "sha256:2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899eab436"
         },
         {
-          "name": "age-v1.3.2-linux-arm64.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-arm64.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:a174de2bf22a72efedd1a779cbee8b7d5605b41a25fae085807003b4abf5688e"
-        },
-        {
-          "name": "age-v1.3.2-source.tar.gz",
-          "size": 2402764,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-source.tar.gz",
+          "name": "age-v1.4.0-source.tar.gz",
+          "size": 2404447,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz",
           "content_type": "application/x-gtar",
-          "checksum": "sha256:c160d6f907992561413a28818f7d7585b35977cdbc449f3e96c4f8c99d22d21e"
+          "checksum": "sha256:402c8a0881b9fa797334e4d3243ea3435885f64ef313c57fcbba962b7625ff3e"
         },
         {
-          "name": "age-v1.3.2-source.tar.gz.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-source.tar.gz.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:ac5c43c88c9d0ddf887045bb5a61a931e2c57b8053f1d4701a9d0cd3ea5e7e58"
-        },
-        {
-          "name": "age-v1.3.2-windows-amd64.zip",
-          "size": 20250704,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-amd64.zip",
+          "name": "age-v1.4.0-windows-amd64.zip",
+          "size": 20272849,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:f48d8f8f9ebe903ab5027ed067652f2cc1db94bc206976430133b905dcd8e8c7"
+          "checksum": "sha256:127128b0b996b289f83515cf623665c720260cbfbb3546fbf5954e5f50b7b45f"
         },
         {
-          "name": "age-v1.3.2-windows-amd64.zip.proof",
-          "size": 1921,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-amd64.zip.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:00ae35a24a47b9bace52ec62f06d402f38f6ecba4ca099d060a137e82ef0bc1d"
-        },
-        {
-          "name": "age-v1.3.2-windows-arm64.zip",
-          "size": 18467630,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-arm64.zip",
+          "name": "age-v1.4.0-windows-arm64.zip",
+          "size": 18487701,
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:fae351336c8d5f30f93cc3ccdec16d1ed7851d68cdd6656d41955cc31a447c9d"
-        },
-        {
-          "name": "age-v1.3.2-windows-arm64.zip.proof",
-          "size": 1696,
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-arm64.zip.proof",
-          "content_type": "application/octet-stream",
-          "checksum": "sha256:62af308da80e3bac3e0d019922cba5011c3025a0293a95530d70a235490f014f"
+          "checksum": "sha256:30ba340886f9841ba92b6b53c486356ba80d6f8646894e7397cce73d7b5d22a3"
         }
       ]
     }
