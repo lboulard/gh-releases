@@ -4,933 +4,933 @@
   "url": "https://github.com/watchexec/watchexec",
   "releases": [
     {
-      "title": "CLI v2.9.1",
-      "description": "",
-      "tag": "v2.9.1",
+      "title": "CLI v2.10.0",
+      "description": "## New\n\n- `--rerun-after`: run the command again if it hasn't run for some time, for when it depends on more than files (#1107)\n- `-f` with an exact path now selects that file even if an ignore file excludes it (#265, thanks @xgbtxy)\n\n## CLI fixes\n\n- On macOS, the command was sometimes killed before it could start (#1030, thanks @injust for the crash report)\n- Shell builtins like `source`, `exit`, and `export` now work as the command (#1233, thanks @ksuvar)\n- Find a relative `--ignore-file` when starting in a subdirectory of the project [regression] (#1235, thanks @ksuvar)\n- `--poll 0` is now an error, as it would scan constantly (#1240, thanks @Cohenjikan)\n- Show the name of the signal which killed the command, instead of `Custom(4)` (#1208, thanks @goul4rt)\n\n## Library fixes\n\n- watchexec: on macOS, changing the pathset no longer loses events on paths which stay watched (#1242, thanks @Jac0b-Shi for the report)\n- watchexec: ignore path events without a kind when summarising events for the environment (#1220, thanks @lkjsxc)\n- events: convert stopped and continued statuses correctly (#1219, thanks @lkjsxc)\n- project-origins: treat Go and Zig as software project types (#1216, thanks @v3rysp3d)\n",
+      "tag": "v2.10.0",
       "assets": [
         {
           "name": "B3SUMS",
-          "size": 3619,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/B3SUMS",
+          "size": 3651,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/B3SUMS",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:695662a3c872f2e474459af7493d23f2e4b040286f41ee0663029d429494232b"
+          "checksum": "sha256:15aa4952912ce24670b120369afe0080841f73afa2039f73e598e08d54365b65"
         },
         {
           "name": "dist-manifest.json",
-          "size": 8824,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/dist-manifest.json",
+          "size": 8890,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/dist-manifest.json",
           "content_type": "application/json",
-          "checksum": "sha256:e0936ba865802e08c859a6d293fb61e615af7922454ace16ceaba14aade2b31f"
+          "checksum": "sha256:f23a0c423a455a0e9d652fc801d5b22897d9023525200af69a08f7445bf20d51"
         },
         {
           "name": "SHA256SUMS",
-          "size": 3619,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/SHA256SUMS",
+          "size": 3651,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/SHA256SUMS",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:1c722242c13ac632613f32946b11444e6618c9ca424c479d7af8016a4c8217fd"
+          "checksum": "sha256:5cbe055d1e05d4041c81b95e2fa615ae5ee383d38bbd38e54096cdb4f8404082"
         },
         {
           "name": "SHA512SUMS",
-          "size": 5667,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/SHA512SUMS",
+          "size": 5699,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/SHA512SUMS",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:40e865f02837748da4c8801ef39edc431ef4b31fd6109b6b4b1f64b492fd85f9"
+          "checksum": "sha256:d9ed1eecbc37d257042f02adc8e6491f1bf2bb6f3718fba42e0153ce40cb4508"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-apple-darwin.tar.xz",
-          "size": 2285120,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz",
+          "name": "watchexec-2.10.0-aarch64-apple-darwin.tar.xz",
+          "size": 2293740,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:9aeb8297f52d7abb2f65fcd202fe7ea69de59fd1fe9f66352ba38d5dc93e5eb5"
+          "checksum": "sha256:c04a738dea9c9e622a894063a57dcf2a244af74fc4be783d447385902e5751b3"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-apple-darwin.tar.xz.b3",
+          "name": "watchexec-2.10.0-aarch64-apple-darwin.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:dbc15872a0c6b8c207daf78c070a3f8d438ab76c93db1e7ec54c3c7500d5b3a2"
+          "checksum": "sha256:fe504a4ad3116b43b3a379b457b6dfbf85dc1c607fc9ce2bec38ac0c2f64e953"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha256",
+          "name": "watchexec-2.10.0-aarch64-apple-darwin.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:77e10264bd575ff5ce79561864701f033af9f1a68d57ff42d8b25ca1fd0be259"
+          "checksum": "sha256:d1791fcf132d337be86cec8c1d8361841f8f06a7f29eac2153e514e18354f031"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha512",
+          "name": "watchexec-2.10.0-aarch64-apple-darwin.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:15491bf8d28798783a72b9074ae47dd1d9d91a8b24734c6020ca7422d5031475"
+          "checksum": "sha256:2077c7e4da7aad61b5de23802385457f17c66f96e2fce6cfbca956ff82107ac8"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-pc-windows-msvc.zip",
-          "size": 3670804,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip",
+          "name": "watchexec-2.10.0-aarch64-pc-windows-msvc.zip",
+          "size": 3673896,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:4baf63e1e432dd753c33e0a332830ddf325f7be7973af2244f8b92fba1e8d861"
+          "checksum": "sha256:6d38d34b0359a1a313c2227f0a999216ff5a34c670cb537b164e21fc492a8e71"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-pc-windows-msvc.zip.b3",
+          "name": "watchexec-2.10.0-aarch64-pc-windows-msvc.zip.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:08c06ae525d1673cda69663ea09e080c0d6df9af6f38f970b3b6387b35e31c40"
+          "checksum": "sha256:d2d54aa59279bd41f9c76ac72f9099e26f91af32ec0ca717b0608dd26e8a3f3d"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha256",
+          "name": "watchexec-2.10.0-aarch64-pc-windows-msvc.zip.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:908d00c80bb42d17e3b9bd245ad359a0644a4bec01d7040494f2fb0247a9d52a"
+          "checksum": "sha256:a24ccb3eca356d033462665bfbda9b036c58226b81417587ebfff1f969513f6a"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha512",
+          "name": "watchexec-2.10.0-aarch64-pc-windows-msvc.zip.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-pc-windows-msvc.zip.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:9d18c6a93e7d7ad564fd453102c2605c7293d8db0493a694beb09d70e9d0f6df"
+          "checksum": "sha256:69d2bd6254109dc8972926d80dabf2726ddc42726f3be5ee72ad2a4ac9b5f681"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.deb",
-          "size": 2640268,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.deb",
+          "size": 2668036,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:afe576c29e603a3c5e0333f7dc6ffd66e632b17441a2a141e45a849288f60446"
+          "checksum": "sha256:401fce88f398c0feab22d9ae8a1109e6654e644a2abf6875c39f2642e1bcdb70"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.b3",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:b709f2624a3263d3be592d19c399762c14b8a4debbcac2b75da743c37a5f79bc"
+          "checksum": "sha256:06a05975c408fc0c87ff1baf37353a1b29c7d608d270047752168aa61c0394c3"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha256",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:67dbfa197af92510faabedab6c9b694eb216f476db88729ce71234494e7fb14f"
+          "checksum": "sha256:1d2ecc6664e0349e822ae8cfaf395822ba838a903327c2ac5a5629007dabf1d3"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha512",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7eab0f2d7fdbe6d59c421cdcd62ccf8e796f51064ae45d7ab068e984c27d3b73"
+          "checksum": "sha256:0beda45b54d71e1914c30ad9f07a3671af5bbafa6dbd834b5628bf61a755410a"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm",
-          "size": 3059214,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm",
+          "size": 3087470,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:0f2e21c97ff7857264567fd238078e13afdb73511a3337cfb23c3e01f4622a55"
+          "checksum": "sha256:6d9d71ec6d99883fab064c62f94c72b9e028dd4958d37b1b7c16a885506a38a3"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.b3",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:499862337d5b925af63ebd69ee9ae2f858f1027bc5622e89938f8363e6a19c4c"
+          "checksum": "sha256:e9729a09469ba61a6d8bac22e8388189b070f4708f34a491786a22eb2d689c54"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha256",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:6a0210de6dcd973ee58b8ac5779915326ab4da7c1c5fc0aee0eb21f5b22dccbc"
+          "checksum": "sha256:ea1ec2445e29d78193dd3aa50740b83a4445ff89ab0e1c8673579d5052fa3263"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha512",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:8cf9533973914123f4cc8baa9f735f087a343e9b3cef4c39996aaad63fcb1434"
+          "checksum": "sha256:ff75c56ff5178b4e14928401d4ac9884a978f3b1d733534e8c914409ee3436a4"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz",
-          "size": 2627344,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz",
+          "size": 2656216,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:5b1dd5a5b0c64712ef5116edf7d88fbbd1bb0ae9caf28f234f0fddfb5a62bf78"
+          "checksum": "sha256:3d58ded3387bbb4e3a2b2527f8bf77b07a2b49e63195048085ad7b59ba8010ee"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.b3",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:bbab9cc9fb363e4950b5a70406e444684394760727a3dd8465659cbb3579d313"
+          "checksum": "sha256:6a5c7fc31959181d2c2d50a463cf01f9530265208763ba79ba70de4e213e7954"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha256",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:e8736bba8ee889430e410160f2d26b26b3cf452bb226d5d374a9d3589f5e3b00"
+          "checksum": "sha256:e1c1168580a9791de4a3f240e4267bbebedc50c39ed5b143cc2795ec5c437c09"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha512",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-gnu.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:ab67f694c34234a9cb3c7a43a67387a860eb9188290db9699f1eef686415a962"
+          "checksum": "sha256:86921145d4f3aafaf6b23ba7e6757bab43953471a0f7de4e451c13700699349a"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.deb",
-          "size": 2718836,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.deb",
+          "size": 2842580,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:2dda0e863d66b7525cd155623dc411cc4af4dcdefe4dfd37f350f0c4204e42bc"
+          "checksum": "sha256:93d205a566738d0f839e2efb777553c44c2d642fb3aef348a26c4e341c7f4d5a"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.deb.b3",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:1b8175779adad56b989f59f062f4e7d394191d228f33428f5768eeca2a07e78f"
+          "checksum": "sha256:1c10807bdab759aae5e015a5441ed7967d2adcce8f5ea4e1d24d4ba068cffcdf"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha256",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:6a071f0637ad0fbc19d82cade5419e1584d0104be1925376af3842f4852107fe"
+          "checksum": "sha256:6399392f7e67b0c64c5f624b89f0ed270917a65621d354b2964cb819889ae213"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha512",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7f5873c6e928385fc8b0fd067305fdcbf9d0556d993a0cc34df8d076813295e6"
+          "checksum": "sha256:e9d5ce03367a8976e031689085d74f4e1896d27f0a6a457cd9b07ab8c972c61d"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.rpm",
-          "size": 3143201,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.rpm",
+          "size": 3281022,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:f3ccca03f0287347c30d82402be14b998d0e3cb09183e3a92538b70d3bb9ccf8"
+          "checksum": "sha256:dd3be254babceb8791d86f00a1045ea42f3c39183ac75400f76f0c36ba00b524"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.b3",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:5fe471a9a4b699415cd56d22af40cfd54ee6364f00bfa86cb74876e1ddf6050c"
+          "checksum": "sha256:292af77704f2525b262b078ab857aec5926615061bab37e507d877c9a9580712"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha256",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:e8c2333a883c3dd67cffee783422b79d7f24e3c3516f1f888284a635f1bc11f0"
+          "checksum": "sha256:bf7dc2a1700d80c09be6b2c6964a13e92030d974fd0105094ef6da1d63afba58"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha512",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:ee27f4e78d0e61cec56d7a470312d1fb789444c5614bb570cc45ea3048635fe8"
+          "checksum": "sha256:c6fdbd783838f5ebe4a88b95210287d40a2abded99b8282e02ad428020569f31"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz",
-          "size": 2705940,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz",
+          "size": 2831168,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:c03f68f2e810ffb5fe775779d3fd9f984955872c72cee983b5fe4c8ab2015420"
+          "checksum": "sha256:ccf74e143802bb4a173d2c2a0b47e8ea1acea6759639c7f76c0fd0424099b0f7"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.b3",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:f899ce1f8190db74c49e576edb4c15c7613220a618639aa5c0dbfbfd92b5e005"
+          "checksum": "sha256:0a37f51ca61492f9211fc9e1f32e690d8dab358e824dcf7c4eebad6641801c24"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha256",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:2451632532ad09ee4fe18088b5278628ed0c1b3da5d38ef93c0046db435cc8ec"
+          "checksum": "sha256:b08208f41d3b38c6b7bcbdfdf9d1f1338cb95575dd335d634e20e8efedf101c7"
         },
         {
-          "name": "watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha512",
+          "name": "watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:dfb4a62f874768117b939bd90053536e88f54f6e75f3ccbe2bb2e088550a3619"
+          "checksum": "sha256:b61e903fef464f52d638e03f8ac02abaf6b5e6bfc38defb2172da0b39cde4c5e"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb",
-          "size": 2763992,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb",
+          "size": 2763060,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:715c95b108b579021148eb0797ee11ca4cc2cdd55e31402db8cb8f8190a8bb31"
+          "checksum": "sha256:f4c45f17429b9d9b728b160844b4e239f8411434b3e10642e6fa6400dc87cc88"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.b3",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:514a56926d939d08d1ff1fc2fa2b2bd47a6bcb6a6d6928ef429952e95d724b65"
+          "checksum": "sha256:aeb77fa7a096fea29daac98e136feb0e68e0656b4ed809d6d40029e362b3ef1f"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha256",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:29e9aaa2bf3f9715313e9b780b0aaf48b267c10dcc8d018c12fcc37bf4c285e9"
+          "checksum": "sha256:bab6ea33c6a09598694365c8f9be5aae496506f61a7c9d5845ccb4d4f4c98116"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha512",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:ca810ac8fea759b594ee18cac2b6fd3eabfe5f74028f9d5012326fadfb708782"
+          "checksum": "sha256:70ffaf5b17a8c62fc53b484cb0ac5829dc93bf33d72a5f30a2ffc84f47642c02"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm",
-          "size": 3222592,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm",
+          "size": 3219242,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:fe955cfb78bbc90e186d725300b727e3286b09f70bd943d99dbb0bb814124265"
+          "checksum": "sha256:0a4dee87e0a00be9473a85a80db1ec4753a95f6d6ee569584a757a534407cf6c"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.b3",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:62ea2f408f42df200429d8a40d5b0c414bf10235595610e632e29bcb95f21c36"
+          "checksum": "sha256:a148a4396c1664175ab54bc3e4729839f49eaea2a72e2fc8c2a86471db16a27e"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha256",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:17efe180c55b8d57dfec845f8623bd315f4db69b662bb997e39b312e1189afc3"
+          "checksum": "sha256:4de301b14e502c4d4c5471f14a5410cbed6c6dc4f01c60e6e8a30aef8491291e"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha512",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7fa834d7f5f63cf7228538d6378eebe25ca682d665aa5e4efffe781366252d9a"
+          "checksum": "sha256:4b3c07a4f6642c3edf490994df8a4ff948a69bfb0e912e0593420aa924e9b2b3"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz",
-          "size": 2750904,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz",
+          "size": 2749412,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:590faa3e3f364faae7cc861dc8b16fb96e95837d6087bc4976ba17c114c93106"
+          "checksum": "sha256:26957d89a251ccea43bcc4bd499f86f06d7caef31ca0c9cf3e7c312cc040795a"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.b3",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:61735f2624684b5daf378f5bccb31b53702f31bb37183f3bbf2d4a12a8c2c130"
+          "checksum": "sha256:e9b9b5048a93e327723be6a87270d97d19302ef610bca4bf465c91bbd219ec02"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha256",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:4fb4b2b57e83fb661728410a225b78fa79a7a132ca8c42e592304723617d76d7"
+          "checksum": "sha256:465b3c3a96408f05a6d3a47c851251e71e99ca94c39db90af5223520cbce53fa"
         },
         {
-          "name": "watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha512",
+          "name": "watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-armv7-unknown-linux-gnueabihf.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-armv7-unknown-linux-gnueabihf.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:6fc07a05bd8c1d9a01c89c66211bfcc497cc7396aacbf7e0459e377ff719ae72"
+          "checksum": "sha256:723b641f5430e4e484c0b7ffe317514b3c995f6e8a055f37d243cbbbd06a2b7b"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.deb",
-          "size": 3271812,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.deb",
+          "size": 3393488,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:08902425cdac7fa13d134aa5636f7424ad5daa99a08a3563b4d7f949cbccdf44"
+          "checksum": "sha256:adad23e84896b81b5a5574cb1ededc4fb7afd2010cce52f8b8fcd8561e33d3b9"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.deb.b3",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:36a1760035af44df43bb4a523d0a3c7f0ad28808fc78f00e66328cf6bc859eae"
+          "checksum": "sha256:154ad59c7269e3831d5bfb9e1832e61f471625fe7994acbba9c6f64b6cafae0e"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.deb.sha256",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:c29bb8a4512c8acf8d97f820f670253f3105cd38e279bf026bb24271be568c6f"
+          "checksum": "sha256:60042dcfbcf2937710c7140373ae0a1b917bf8646f6b338402065005ff8ad4ab"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.deb.sha512",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:d8623996597711e7453ef5b1a3506bc086c74f4140fd26d61ffce233178399d2"
+          "checksum": "sha256:a9282576917f80b19b9c3dc112bd2b11fa5e7d712e797da7c7b1a6d1958ac2a6"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.rpm",
-          "size": 3515073,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.rpm",
+          "size": 3644199,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:92c15f5178a38d6edd4f9f75aa643ad691093ea215f18e48bf8f1b89aa811332"
+          "checksum": "sha256:7bc967daa132a15d746f1b4fa662b088c0e6b1dc9e5db355485a763273209b53"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.rpm.b3",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:5d72f97072731acc3446b6092cea382f1091b7d388ae8253b4038411cdcef8ce"
+          "checksum": "sha256:269d97fbc55f7889cdacd706b444fd2ee6a7ef94b9d786ea9b49d1622333a963"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha256",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:0f4795457c9b181cd3a7947bfa196495d172035d5a5d74188c7482bddde563e8"
+          "checksum": "sha256:bcb1d0957d362c866f7de6d24b32b6d92e82d9e3d131b36b66306083b01a0f64"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha512",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:71a08a055cdf8a1f0828a304b67613f7b82f02982a0085731ae46a47192ebe9d"
+          "checksum": "sha256:f87d638ed652aceabbc15e14c25a2dfc7ec5a961d0f5db75feb9c832cd245330"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.tar.xz",
-          "size": 3259280,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.tar.xz",
+          "size": 3381712,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:26e840cff5c770d98083217170bc4e1e81a9d8a3a9c62d133089b3fe5250c8d9"
+          "checksum": "sha256:ae61757718df62806e8a88c0486d7eb8ed76b2fd4e7598dcdb129081cf0201bc"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.b3",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:ae6e06f5849cb09c86a9045cf55e7c9d2945170621aa2bb9ca3688310b17e413"
+          "checksum": "sha256:afc35cd876f2da5ed6ecb1caa4a3afbeea720704d0bdc0e7ed60f060325cd613"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha256",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:a11981c75e86700c0adc5f5ec3f64d25bfa141509339f43d34b72a55df94458b"
+          "checksum": "sha256:62437ef932cea7e7c5df5632afee6270025b5f3fb266115143283fa84464c558"
         },
         {
-          "name": "watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha512",
+          "name": "watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-i686-unknown-linux-musl.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-i686-unknown-linux-musl.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:9cf3569449e666a8e660304a68e1789561f317adf6d00851529cf0aabd7ee60a"
+          "checksum": "sha256:c56ee9ca4551553c538f07ea593eb99ea2276c196623a1376efeae42aa0a06ce"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb",
-          "size": 2919580,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb",
+          "size": 2941592,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:78f29a24ffb40080e319fb340462a63fc455f0ad391cc9de0d3847aa09ff9ba3"
+          "checksum": "sha256:ee8a6ae1a6a3af701826ebeea26092518555a8d2cd75569d2a86f587b7467b93"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.b3",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:705b699d2bcaece2ee02b253f0e27ebba09b679b233045a86a9da1ac69d4cbfb"
+          "checksum": "sha256:af42884bcc868a2c5887bfe88ae42274aa46b6dc27a48903754bdbbebd37ddcb"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha256",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:4760887cfb2743c5b9de257514626abfb3054987588b8fadf400cc8762fe5ca8"
+          "checksum": "sha256:65cacd83e5a7834b639a22076cd2d906064ff450701bba27279e7ed5b9b12dc3"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha512",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:18eb0aa1b58b8c12f755029c89179e4f3c1def108c80d4264aa41b0c15cf41df"
+          "checksum": "sha256:0af738d7b63e91d17d139469b8a8467eeb9ff037bab6c4869aa668f59a2f031f"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm",
-          "size": 3368828,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm",
+          "size": 3392842,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:b0814380dc7ee5acbc94c75cbf18582c7885d8bd54e87b3d7a0f05c1e78b9bb0"
+          "checksum": "sha256:629c6ae801598f63a1b6af1b27ae3574826513646799c922167fbdf53de2e0a0"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.b3",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:6219d08f78ff99f9cd2606db661919319e4e876cf527300c840c7e6362efbf0e"
+          "checksum": "sha256:c048de09e66037df72843b90987254365dcedd11c6ab56607e33c0cfcbe25330"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha256",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:3bd335595f9cf55d76f21e2afa64d939b119da67b34cf5a7009d724521441409"
+          "checksum": "sha256:8f0d425f6f83ec09ac71ea71fb35455406e2484df33e1d2de9103620b35fbd13"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha512",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:44d15606984caff6011660d0ac1ecf46249f13fab3bf2bf42f3b9e6a5797ba11"
+          "checksum": "sha256:7bbbe8c7f54e0820a85e1077fb57113ab6d9cd3055ebf1ac0c84ebca1afc0b14"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz",
-          "size": 2898776,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz",
+          "size": 2919788,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:e0ed863ccf30b19a5f61d7b6bf50d5a3e090c55863a81ce2acc464c237ae272a"
+          "checksum": "sha256:73470629785721ee031df5c241574073c1be978d6298a7b6371eeb01d00ede02"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.b3",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:836bd0d88a938748649170764a1d502cbdbc3043bfcbfae0fc01c965a1832cc6"
+          "checksum": "sha256:c9a486567de7e1ed82ad4700739ec8d6d7c52d6736beb13efd34d9e56bcf5fed"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha256",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:89a245888dece63b120deee925f4167c82f8215d7355682e5eed1b8f1ec136f8"
+          "checksum": "sha256:0265ac4bc649f545c5c469202e0466c251287730850c94ad54346f35990c5175"
         },
         {
-          "name": "watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha512",
+          "name": "watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-powerpc64le-unknown-linux-gnu.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-powerpc64le-unknown-linux-gnu.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:cdc9a8a8bd3edbb1f0d55160498b68102ec1671df4a75e0da5df3b5206b230e9"
+          "checksum": "sha256:457d05a2a960a6d2c6a4671a82d1fd0fba4de85b967c860a02051ea0ca38953f"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb",
-          "size": 3021404,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb",
+          "size": 3027564,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:999b8f113cb0abb9638938663e11ee0f6501ac698fbae85ca3eea5278b0b4e31"
+          "checksum": "sha256:65f599a47eb3d550d9f1cf9ab3479e80793f3f0a832ea2303d5ce5ee7e84a41b"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.b3",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:f4f9de94cd94bb5c89952e4a2575e6e56554939318c22098587c3e6dea975251"
+          "checksum": "sha256:b78e0f05fc1b113455bf9390ded79f0332b5d49dfefeb165a8ac81a8f90e27aa"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha256",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7100b0cb628132b79f7f7513c4c9b313fc2c5675e03d4d00ab151d23944ad6f2"
+          "checksum": "sha256:d3655b377ef61b467dcfef853cf7a09f9e6602c65ee2c397b851080acd5d7bbb"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha512",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:24ecb4e8df3d0175d447a06ecd4509b829e7ec6ee3178ec3dd216f8eef16f2c9"
+          "checksum": "sha256:225aab126309e35593d377e001c33e9ba82a63741ed9bef4634a2b9747049598"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm",
-          "size": 3322602,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm",
+          "size": 3320404,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:5aff9068ce810e88826e40216efc1676737874eec92a8725a2d8233b6b5128f6"
+          "checksum": "sha256:da7ce1fa9731b064532ad1bc539756ef0b5f4c72fcbfd689bb8f3ac6bd5bafde"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.b3",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:df8039158d3f34631cabdf49a181c77a161fad73b7203dbbea9956931265e45b"
+          "checksum": "sha256:fedf7d1bdac82d82d17c88c588b60a5074337045ccd0300a787a526b059fe7f0"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha256",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:66186e8403ad5722ad8f92a01bbc8d87e4b8d5066b8a9c5b2e534d80c40a8304"
+          "checksum": "sha256:dcc299c1113291034d688d28a3cd8d93453e8b4ff85b87f614c5d0f58eee4e7d"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha512",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:920f2c301d508f072565d57e9fc156e1f61c94d1ecb04f580217a3203e2fbdd6"
+          "checksum": "sha256:d8604333a49ba06bad9f9b09784151cbe6696c560e744f6887552e901cf3d261"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz",
-          "size": 3008548,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz",
+          "size": 3013104,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:a832e89a6d346fd7ce23d3b04484adba4cb600a248fd0ef0f8950a3b9cce3e1d"
+          "checksum": "sha256:fbb524dd68b433ee693de41238462be9b62e3237caa8b00797ac04ad9410dd72"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.b3",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:c2f0878d13b24e06394f686d3e32fd35ada75c7810f348ce87fbd562100b057f"
+          "checksum": "sha256:d6bef1d88dbdc21a32f4eff07596ca99f0ccf0f82437ad0e7a76ea73c6a80fc2"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha256",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:8f282456dc93d86749b14e016170821a0f6da1ff59fba4b99053cbcc32f4ec74"
+          "checksum": "sha256:97407e1bcb723b7d22012c4eb4378e348748917feb92ad96d23180c367f8d596"
         },
         {
-          "name": "watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha512",
+          "name": "watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-riscv64gc-unknown-linux-gnu.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-riscv64gc-unknown-linux-gnu.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:aa6aa4e09ba72e35d2d19a69f66e626be6ae9bc428245f4a3953a4c4951a5866"
+          "checksum": "sha256:98dcc7e93a3105e8db6f31d3d9403fcef225e43b50ad68ff45e928e6fb3d7009"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.deb",
-          "size": 2969936,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.deb",
+          "size": 2984272,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:10b1ad78002f5020faed3abfbdf47d4ae94dba681d85c8e478b266d4fc25d5eb"
+          "checksum": "sha256:e4d37e290424571f40ee95f0afefe8db61b4f17f91d59dffe01a6f5eae1fea9a"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.deb.b3",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:8606076cdf80f59432f913987a3e69e6d7eb029779a7adf5d9499ff465874a51"
+          "checksum": "sha256:6a729817febc8bba3bc162190a8cc15ca69a525030ba5b9749111c6be4a59ce3"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha256",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:a9d37ec4326124fdfd48b7ef619c0aead865d9a5cd048338257ffdafae126285"
+          "checksum": "sha256:1dac47840c42cb1d954a8a9539faf26d9db694585da72d9d0a13039776f54269"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha512",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:13431c40deb2c6f2a2daa0bbecc851741f9848342a09dd67d01ff05de05713cf"
+          "checksum": "sha256:96ab6e68e8a06c2d8c2f99d1c832892dac7f85e6b7ec218f4e200aa16abe0c69"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.rpm",
-          "size": 3369452,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.rpm",
+          "size": 3385983,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:fa0e6c7ab46edca51bce73a6d2a7a80ebb6de9b012396befae9f3dee12016db6"
+          "checksum": "sha256:0f7e5acce759ce61baa5b56896d5f7d6ec7f1dc404ad8151ea3b6224f9b27eaf"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.b3",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7e6271d4548580604c621d1e182439671883b069ba322477c5e5f81406bf5a5a"
+          "checksum": "sha256:00aff2e9e2b411db724a1ce1828a41151545a39fe9028bb5487a7c8688e83cfa"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha256",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:baa098e4246828a081253c7557d1bb4c05a5bc717057fd2d46af94efde4c8762"
+          "checksum": "sha256:d97fb66503c7ae42f67e6602d8a7abc97ba1af3a5bd958815fefb504e30fcdbb"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha512",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:be2e14844921f6b8816aad829c9005a9b5bacafb378526bd8bca6dcbe95657ae"
+          "checksum": "sha256:9332d73b3df1e43bc61ed0636990f62dbad85f7bf46ec5765f81d750374c9eaf"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz",
-          "size": 2948476,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz",
+          "size": 2975480,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:76f5cc265c4052f7b6ea9845747b9ae5a4ec4ba00242837a4a437e2f0feb5184"
+          "checksum": "sha256:6c2d270585f434274c5a828714b667bfee1a3c230e9b00dae9a7dee13e41fbaf"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.b3",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:d3dd2dfbf0a33545894ed08bbda1605918d3d01a9f7a5e03681aa563f38b7a01"
+          "checksum": "sha256:863c62f2e02ab2cd9865a441bb7b23ae92fe7914ac5e2c760225e6b150acc5b1"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha256",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:50ace9403126626dd0769769b9b0df39df02d3417124c9476e8925db5fbb6e34"
+          "checksum": "sha256:a451d9def0d54b0ea28999e01b62a1db78d524a8a17943071c4b7cee3b5fabc9"
         },
         {
-          "name": "watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha512",
+          "name": "watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-s390x-unknown-linux-gnu.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-s390x-unknown-linux-gnu.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:38caba36bb29127d7c52a0a0fcb7b4c89c8a16406e937efbb577f4f9c5248b8f"
+          "checksum": "sha256:573e0e914482f5ecc4b380b8b45f26b0e5ff75664f239c9da00958a442ba2ee4"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-apple-darwin.tar.xz",
-          "size": 2682404,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz",
+          "name": "watchexec-2.10.0-x86_64-apple-darwin.tar.xz",
+          "size": 2675188,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:59d1698b9393c1596638dafbb52f01ee18fc4ca7845040e449e2473363041b8e"
+          "checksum": "sha256:a84cc6d836958e231b79d62b3cfecb9d8d84661fb2fb00d718e2ee2513553cfa"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-apple-darwin.tar.xz.b3",
+          "name": "watchexec-2.10.0-x86_64-apple-darwin.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:3f0e9cbf122dbafe269ed0b9f27db72624edd644b24dabb8262ac793eb740a6e"
+          "checksum": "sha256:8c274897bd719bf9e75309c5ec38f11dc1f91f25c550f9eb0fd6cb4cd6cff1fd"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha256",
+          "name": "watchexec-2.10.0-x86_64-apple-darwin.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:79d4bed92f8a74a215e5829c42cfe3b1bbd71026fc49f66a30afab041f726873"
+          "checksum": "sha256:18af5cac57edbdd252fa5b5fd4230b7cc80b8772b77d59a6fab6d435e4875b01"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha512",
+          "name": "watchexec-2.10.0-x86_64-apple-darwin.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-apple-darwin.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:dd572ceefb9fb44049f679c6864ed2f53720ef13124edc9cc2ef96b851c674f5"
+          "checksum": "sha256:97a0361c55418fc6fdd958bd0d6bffab15ceed356bcc1be59fc4dd19a569c9d2"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-pc-windows-msvc.zip",
-          "size": 4019253,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip",
+          "name": "watchexec-2.10.0-x86_64-pc-windows-msvc.zip",
+          "size": 3986150,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip",
           "content_type": "application/zip",
-          "checksum": "sha256:859e5fc095ee7d1aa7d0880576d63d91396b665aac570f1a9658cb401b44eb22"
+          "checksum": "sha256:a76a5823c06197e0703d4f72e912e20e77ddff8968b9a9cb26c16dff4679c3aa"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-pc-windows-msvc.zip.b3",
+          "name": "watchexec-2.10.0-x86_64-pc-windows-msvc.zip.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:27860e4c1c22186649c1aabae01b08a4e158784266373cb63aad25e61b3410b7"
+          "checksum": "sha256:810f991077f576402105279b04ec66f72d000ef017ffe11fa49763fd4ac8e82f"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha256",
+          "name": "watchexec-2.10.0-x86_64-pc-windows-msvc.zip.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7acf539908353d1b11760e320c8ddf92ae1c70e0dca9038e6a302a33343caff7"
+          "checksum": "sha256:9adf5d021ac80ea89a9362a210d8768684f8c6b48b3ed40f2481b8c284449041"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha512",
+          "name": "watchexec-2.10.0-x86_64-pc-windows-msvc.zip.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-pc-windows-msvc.zip.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:997580ce5f8399eaa294a8cb32791e3f56b4fdbad0296b1ccca2d32e6dd3e196"
+          "checksum": "sha256:ca9a42b9d6e468992ff209b789aaabacafd412dbb6ed37dd6f09e6627b918fa0"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz",
-          "size": 2963388,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz",
+          "name": "watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz",
+          "size": 2975352,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:0a86b8fcb978170c81e53755f69cadd41914308aa765e2cbe31116ecd278c158"
+          "checksum": "sha256:780f1d1ee67405921b86c3f36a6bb6d6d5dfb13599393f45076466e47b28f996"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:cc197c9f4f7a604995817a1708bf6bb6421d57d6e177a1ce258091cc02b02a4b"
+          "checksum": "sha256:d6d570795d52f8040717b773cc4ab0db18f662be88cc4c014f794d6fc9b51294"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:c9c423281ff4733b1246cc7c326e850209d64848a26eef54507d5e1b54db9552"
+          "checksum": "sha256:fcdeb68d59d57e52555a52aaf649abbc69669c916faff1dca57204f48b2f6a56"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-freebsd.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-freebsd.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:bb771345fa99b93f69fa08bdb958a805fa58288a93213d7e6ac3cb8695b4b944"
+          "checksum": "sha256:3d5e5ee49c06169c7203856d748b636a81c2dcb466afafa9e4c4c4fcb5e27d3c"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.deb",
-          "size": 3060892,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.deb",
+          "size": 3074260,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:69eb9aef7a12140b11d76cdf3be0b1137c2790bcc98d2264a4a9ae875dda2e52"
+          "checksum": "sha256:2a6a8b4c07d83e146c16e0816956792bbf986e15ce75644f3c8b5226a1c28b92"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:eab5edc7907fc4f55c8d12d021804def8e98820858829dca00308b4de39519a3"
+          "checksum": "sha256:b33fd21a99a4088e82fe41e55c68e5d6b50c6e0532217b9884084a52844e6542"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:bbbe690fd5ba29402eb61b5e13c0af333b4abff15babab9ea59e0be3e438dfc8"
+          "checksum": "sha256:043f1c43fc0692af69e22fca11a7f5372438f2d9e2ae9f91a0c7ca1da160513d"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:db6fee062109fd69c926ae62a1178cb074e63c685cde81873859f2d7bd9c9dac"
+          "checksum": "sha256:1246e9e28bde818b057531ee3ae0aac2e686beb9a89425ced003d6df25968c41"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm",
-          "size": 3293956,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm",
+          "size": 3310896,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:0463f0700a613f57cd89bf12cfa00b6c1eef526ff8a94a0cfa597498b21bd43c"
+          "checksum": "sha256:9f5639b49a1f11d21a1108fbeaa15b09d26fc6aa5684f4448b0fff77c27c7bfc"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:f059133cfe89ed4f581ebec26022f91b0b0a465dd81251062bbe484957e91a67"
+          "checksum": "sha256:6b193eb3961909390168de4536d6b0b4f875a9a7b2334e33b46a849b4e9b67df"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:8c4f43f35f12f279c7a4f6b6c3ded6ace39a4495bb18b2304d419600be86e523"
+          "checksum": "sha256:9b1967b319003f2ca6d12a6cf48b1897a843ba139f2a64dc564dc8a94f0f7136"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:7c81879f5cea363ee081d00767528b63eb437e5444031ac4dd18100db6953b9a"
+          "checksum": "sha256:98f88b55170ebb850a56c94711239ac411d2211727f045f203d083fd7b0e4e24"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz",
-          "size": 3047172,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz",
+          "size": 3069596,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:ce659e463db82ac6b21bf848c6c9009980f1d13547e66ad52739384d221b81c2"
+          "checksum": "sha256:a7d2603f52c09da6ab3acc915e5b4e6cb1da645cb09ef4d7c128025966888ed7"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:1693a9ca9e0a07f35f313b263f9259428bb6115e26466ed12182ddd34c701ab2"
+          "checksum": "sha256:f2d94ad11c730f5dff5cec73ff03124b9858d029798bf8d7827581a51ad7395f"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:1ead258e6dbbfdad8856ecf6868f338bebed3134cd693b71543179159615acab"
+          "checksum": "sha256:8d4ba4a69965410787d07f11bb012c541ae89ece720b46a191e0c3f7585a1700"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-gnu.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:53d61957c038d759b37d108180a05f24b767adced0616fd2e6b1fbd78eb7dc11"
+          "checksum": "sha256:2805da9f0ad31618ecc087577f055e181c83d6d5951b6a30f04c386fc155aa33"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.deb",
-          "size": 3207500,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.deb",
+          "size": 3331664,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb",
           "content_type": "application/x-debian-package",
-          "checksum": "sha256:c35b085e80c774deabeabe2f1653a35795b11f116be541961c264552b5c6272e"
+          "checksum": "sha256:2e32216fed35a601c9139880bbeef94f6ffc5f96033f58d285385855f40240c0"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.deb.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.deb.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:28a705faf5e1d5cd38f66d4f563b2a95e533b52a4effc4f7999461fbab5957fc"
+          "checksum": "sha256:15e33b7add7f830c975b3814acf339d566c82568593ee1bec3c5b10429362684"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.deb.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:8abfb3ad6e9a910f01e0328e76a105d03a8b9b815aabb9943e09503ce767a2c9"
+          "checksum": "sha256:90e6ac77c480c1ff53fb38513b3242426508298a85f20ac08bd19bfff9bc9c7e"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.deb.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.deb.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.deb.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:070842787f814b6698334795a4df0eec0e3756c0ea359219a2c57cdfb9c807e5"
+          "checksum": "sha256:b18f1c1f73837b2497ea04f6788b14a7e94eedf04f9ddc512ca8580d40529aab"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.rpm",
-          "size": 3436557,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.rpm",
+          "size": 3565988,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm",
           "content_type": "application/x-redhat-package-manager",
-          "checksum": "sha256:50d46688776445093539cd922ca76587ced5677484536a4bf222b92f07229ff5"
+          "checksum": "sha256:81af6af0d34f0f8dadb1b003deb80896161c501c84df9300bb45f11f1a9de2e0"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:73ccad2edad647332a174d1ac17d494e19d97a7ab5c21ed4d365cd7782d11beb"
+          "checksum": "sha256:aba5f878702a15f20337df6ffa0be0576a03aee4d6b5381dbfa070d1025b5393"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:335db3b5de1f173991423989a18e574d89a30eabb6852cbf89e3175e5f8f560b"
+          "checksum": "sha256:aa311e78675fdce7cda63a2193f17e454979f2db0ac65041f081e9fbde78d57e"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.rpm.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.rpm.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:6a7bc5c3a3e9c060a27cf378d458d8ceba356322f9d397271e61f40be2780339"
+          "checksum": "sha256:cc8337e59dda2192ea5edf3e051bf7e2c61e43681f98f7bffd999e34fcab3bbf"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz",
-          "size": 3185772,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz",
+          "size": 3310628,
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz",
           "content_type": "application/x-xz",
-          "checksum": "sha256:6f453d071770f175eae3114a43003b7d339831a72c14cfc35c05a149f07655c3"
+          "checksum": "sha256:95e205632a14ba97ed60b5de5079c1ff7234d902c5da8e9e64455d08b7490764"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.b3",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.b3",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.b3",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.b3",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:c42bdafb9d2ff6e9fdbca4363a1e610ac8b35bb5d333f1b75ad9ee85c9797c20"
+          "checksum": "sha256:e81b621e0b79e681a16b211601d5b04ca742c7782ad02ed87980d184ddd875fd"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.sha256",
           "size": 65,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha256",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.sha256",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:269894c9d0107288df2ecbe6d51ec5b17a16f993c04f3d95e8fb8a9b86cafc7c"
+          "checksum": "sha256:23d22117b94775c6f95fc26071084aa6fb8458a0a7b19c6851e04bde4834eb4b"
         },
         {
-          "name": "watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512",
+          "name": "watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.sha512",
           "size": 129,
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz.sha512",
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz.sha512",
           "content_type": "application/octet-stream",
-          "checksum": "sha256:5c437e9a032cb39aa460fe1b1f6bbc63ee6770e4af49158713bb4e733c9cf107"
+          "checksum": "sha256:08d126675ae55235670830c1819b3fb2c5fa0b599c8d5ea43adf9bd2e073f996"
         }
       ]
     }
